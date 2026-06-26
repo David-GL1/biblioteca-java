@@ -1,0 +1,4 @@
+rootProject.name = 'biblioteca'
+include 'biblioteca-modelo'
+include 'biblioteca-negocio'
+include 'biblioteca-aplicacion'
